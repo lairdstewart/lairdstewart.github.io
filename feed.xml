@@ -2,13 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.lairdstewart.com/</id>
   <title>Laird Stewart's blog</title>
-  <updated>2026-09-28T00:00:00Z</updated>
+  <updated>2026-10-01T00:00:00Z</updated>
   <author>
     <name>Laird Stewart</name>
   </author>
   <link rel="self" href="https://www.lairdstewart.com/feed.xml"/>
   <link rel="alternate" href="https://www.lairdstewart.com/"/>
   <icon>resources/icon.png</icon>
+  <entry>
+    <id>https://www.lairdstewart.com/newsletter/october-26.html</id>
+    <title>October 2026 Roundup</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <link rel="alternate" href="newsletter/october-26.html"/>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+  <a href="https://x.com/tszzl/status/2106450637651333159"> roon on X </a>
+  <br />
+  October 3rd 2026
+</p>
+
+<ul>
+  <li>"straight lines on graphs. you can’t even see where ai happened!"</li>
+  <li>
+    <img src="/resources/newsletter/oct-26/compute-capacity.jpg" />
+  </li>
+</ul>
+<br />
+<p>
+  <a href="https://arxiv.org/abs/2610.16733">
+    Theoretical Physics Eval (arxiv)</a
+  >
+  <br />
+  October 9th 2026
+</p>
+<ul>
+  <li>
+    If you're wondering what's next after all of the AI progress on mathematics
+    this month, keep an eye on theoretical physics.
+  </li>
+  <li>
+    <i
+      >"We present a suite of 50 unpublished research-level theoretical physics
+      problems with verifiable answers. Without AI assistance, a typical problem
+      in our collection could be solved by a world expert in about a day or less
+      but would take considerably longer for experts in adjacent specialties.
+      ... the best-performing agent, GPT-6-Astra harnessed in Codex, obtains the
+      final answers with a near-perfect accuracy of 98% at an average cost under
+      USD 3 per problem"</i
+    >
+  </li>
+</ul>
+<br />
+      </div>
+    </content>
+  </entry>
   <entry>
     <id>https://www.lairdstewart.com/blog/newport-ai-risk.html</id>
     <title>Response to Cal Newport on AI Risk</title>
@@ -4736,6 +4784,29 @@ Gemini has met Larry Page’s 2000 definition of artificial
         don’t know enough about the types of geothermal to comment
         there.</p>
         </div>
+      </div>
+    </content>
+  </entry>
+  <entry>
+    <id>https://www.lairdstewart.com/newsletter/template.html</id>
+    <title>September 2025 Roundup</title>
+    <updated>2025-09-01T00:00:00Z</updated>
+    <link rel="alternate" href="newsletter/template.html"/>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+  <a href="https://google.com"> Title of article </a>
+  <br />
+  Author of article, Venue, August 5th 2026
+</p>
+
+<ul>
+  <li>quote or notes here</li>
+  <li>
+    <img src="/resources/newsletter/apr-26/1d-chess.png" />
+  </li>
+</ul>
+<br />
       </div>
     </content>
   </entry>
